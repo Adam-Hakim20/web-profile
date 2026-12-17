@@ -29,7 +29,7 @@ if(message.length<10){
     messageBox.className = "msg-error";
     return;
 }
-messageBox.textContent ='Thank you,${fullname}!Your"${purposeText}"message has been received.';
+messageBox.textContent = `Thank you, ${fullname}! Your "${purposeText}" message has been received.`;
 messageBox.className = "msg-success";
 contactForm.reset();
 });
