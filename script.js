@@ -31,16 +31,3 @@ resetBtn,addEventListener("click",function (){
     messageBox.textContent = "";
     messageBox.className = "";
 });
-const phoneInput = document.getElementById("phone");
-
-if (phoneInput) {
-  const phoneValue = phoneInput.value.trim();
-if (phoneValue !== "") {
-    const onlyDigitsAndHyphens = /^[0-9-]+$/.test(phoneValue);
-    const digitCount = phoneValue.replace(/-/g, "").length;
-    if (!onlyDigitsAndHyphens || digitCount < 9) {
-      alert("Please enter a valid phone number (digits and hyphens only, at least 9 digits).");
-      return; // Hentikan proses submit jika tidak sah
-    }
-  }
-}
