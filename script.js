@@ -18,12 +18,18 @@ if(fullname ===""|| email ==="" || message ===""){
     messageBox.className = "msg-error";
     return;
 }
-if (message.length<10){
+if(!email.includes("@")||!email.includes(".")){
+    messageBox.textContent = "Please enter a valid email address (e.g.,name@email.com).";
+    messageBox.className = "msg-error";
+    return;
+}
+
+if(message.length<10){
     messageBox.textContent = "Your message must be at least 10 characters long";
     messageBox.className = "msg-error";
     return;
 }
-messageBox.textContent = 'Thank you,${fullname}!Your"${purposeText}"message has been received.';
+messageBox.textContent = "Thank you,${fullname}!Your"${purposeText}"message has been received.";
 messageBox.className = "msg-success";
 contactForm.reset();
 });
